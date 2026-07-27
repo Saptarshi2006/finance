@@ -1,231 +1,121 @@
-AI Shopping Assistant 
-
-Problem Statement
-
-
-
-1. Online shoppers spend a lot of time comparing products across different websites. They have to read hundreds of reviews, compare prices, and decide which product offers the best value. Fake reviews and marketing claims make this process even more confusing, often leading to poor purchasing decisions.
-
-
-
-AI Solution
-
-
-
-Develop an AI Shopping Assistant that acts as a personal shopping advisor.
-
-
-
-Features you can implement
-
-Compare products from multiple e-commerce platforms.
-
-Summarize thousands of reviews into key pros and cons using NLP.
-
-Recommend the best product based on the user's budget and preferences.
-
-Predict future price drops using historical price trends.
-
-Highlight fake or suspicious reviews.
-
-Generate a final "Buy / Wait / Avoid" recommendation.
-
-Why judges will like it
-
-
-
-It solves a real consumer problem, combines multiple AI capabilities, and has clear business value.
-
-
-
-2. AI Fake Review & Seller Detection 
-
-Problem Statement
-
-
-
-Fake reviews, paid ratings, and misleading seller information reduce customer trust. Many buyers purchase low-quality products because they cannot distinguish genuine reviews from manipulated ones.
-
-
-
-AI Solution
-
-
-
-Build an AI Trust Engine that evaluates products and sellers before customers make a purchase.
-
-
-
-Features you can implement
-
-Detect AI-generated or spam reviews.
-
-Analyse review sentiment.
-
-Identify suspicious review patterns.
-
-Assign a trust score to every product.
-
-Rate seller credibility.
-
-Explain why a review or seller is suspicious.
-
-Why judges will like it
-
-
-
-Fraud detection is a high-impact AI application with strong commercial relevance.
-
-
-
-3. AI Personal Finance Coach 
-
-Problem Statement
-
-
-
-Many people don't know where their money goes every month. They overspend, miss savings goals, and struggle to manage personal finances because expense tracking is often manual and time-consuming.
-
-
-
-AI Solution
-
-
-
-Create an AI-powered financial assistant that analyses spending behaviour and provides personalised financial advice.
-
-
-
-Features you can implement
-
-Upload bank statements or transaction history.
-
-Automatically categorise expenses.
-
-Visualise monthly spending.
-
-Predict future expenses.
-
-Suggest monthly savings targets.
-
-Detect unnecessary subscriptions.
-
-Why judges will like it
-
-
-
-The project demonstrates practical AI with clear benefits for everyday users.
-
-
-
-4. AI Dashboard for Small Businesses 
-
-Problem Statement
-
-
-
-Small online businesses often rely on guesswork when deciding inventory levels, pricing, and sales strategies. They usually cannot afford expensive analytics software.
-
-
-
-AI Solution
-
-
-
-Build an AI business dashboard that helps sellers make data-driven decisions.
-
-
-
-Features you can implement
-
-Predict product demand.
-
-Recommend optimal pricing.
-
-Forecast inventory requirements.
-
-Estimate monthly profits.
-
-Identify best-selling products.
-
-Suggest restocking schedules.
-
-Why judges will like it
-
-
-
-It addresses a real business challenge and demonstrates AI for decision support.
-
-
-
-5. AI Payment Fraud Detection 
-
-Problem Statement
-
-
-
-Digital payment fraud, phishing attacks, and suspicious transactions are increasing rapidly. Existing systems often detect fraud only after financial loss has already occurred.
-
-
-
-AI Solution
-
-
-
-Develop an AI system that predicts fraudulent transactions in real time before payment is completed.
-
-
-
-Features you can implement
-
-Analyse transaction behaviour.
-
-Detect unusual payment patterns.
-
-Calculate fraud risk scores.
-
-Alert users before suspicious transactions proceed.
-
-Learn from previous fraudulent activity.
-
-Provide reasons for flagging a transaction.
-
-Why judges will like it
-
-
-
-Cybersecurity combined with AI is a strong hackathon theme because of its real-world importance.
-
-
-
-6. AI Cart Recovery System 
-
-Problem Statement
-
-
-
-A large percentage of customers add products to their shopping carts but leave without completing the purchase. Businesses lose significant revenue because they don't know why users abandon their carts.
-
-
-
-AI Solution
-
-
-
-Create an AI engine that predicts cart abandonment and automatically encourages users to complete their purchases.
-
-
-
-Features you can implement
-
-Predict which users are likely to leave.
-
-Identify the reasons for abandonment.
-
-Generate personalised discount offers.
-
-Send intelligent reminders.
-
-Recommend alternative products.
-
-Estimate the likelihood of purchase after intervention.
+# AI Payment Fraud Detection
+
+## Problem Statement
+
+Digital payment fraud, phishing attacks, and suspicious transactions are increasing rapidly. Existing systems often detect fraud only after financial loss has already occurred. Users need real-time protection that can identify and prevent fraudulent transactions before they complete.
+
+## AI Solution
+
+Develop an AI system that predicts fraudulent transactions in real time before payment is completed. The system analyzes transaction patterns, user behavior, and contextual data to assign risk scores and provide explainable predictions.
+
+## Tech Stack
+
+- **Frontend**: React + Tailwind CSS + Recharts
+- **Backend**: Python FastAPI + SQLAlchemy
+- **ML**: scikit-learn + XGBoost
+- **Database**: SQLite
+- **Real-time**: WebSockets
+
+## Core Features
+
+### 1. Real-time Transaction Analysis
+- Analyze each transaction as it occurs
+- Process multiple data points (amount, location, time, device)
+
+### 2. Fraud Risk Scoring
+- 0-100 score for each transaction
+- Risk categories: Low (0-30), Medium (31-70), High (71-100)
+
+### 3. Pattern Detection
+- Velocity checks (multiple transactions in short time)
+- Location anomalies (unusual geographic patterns)
+- Amount anomalies (unusual transaction sizes)
+
+### 4. Explainable AI
+- Show why a transaction was flagged
+- Feature importance visualization
+- Human-readable explanations
+
+### 5. Live Dashboard
+- Real-time transaction feed
+- Fraud rate charts and trends
+- Key metrics (total transactions, fraud detected, accuracy)
+
+### 6. Alert System
+- Instant notifications for high-risk transactions
+- Color-coded severity levels
+- Alert history and management
+
+### 7. Historical Analytics
+- View past fraud cases
+- Trend analysis over time
+- Filter by date, amount, risk level
+
+### 8. Transaction Search/Filter
+- Find specific transactions quickly
+- Advanced filtering options
+- Export capabilities
+
+### 9. Demo Mode
+- Generate sample transactions for live demo
+- Realistic fraud scenarios
+- Interactive demonstration
+
+### 10. Performance Metrics
+- Model accuracy, precision, recall
+- Confusion matrix visualization
+- Real-time performance monitoring
+
+## Implementation Phases
+
+### Phase 1: Setup & Data (Day 1)
+- Project structure setup
+- Get Kaggle credit card fraud dataset
+- Environment configuration
+
+### Phase 2: ML Model (Days 2-3)
+- Data preprocessing & feature engineering
+- Train multiple models (Random Forest, XGBoost)
+- Model evaluation & selection
+- Export model for API
+
+### Phase 3: Backend API (Days 4-5)
+- FastAPI endpoints:
+  - `POST /predict` - Real-time fraud scoring
+  - `GET /transactions` - Transaction history
+  - `GET /stats` - Dashboard statistics
+  - `WebSocket /live` - Real-time updates
+
+### Phase 4: Frontend Dashboard (Days 6-7)
+- React app setup
+- Dashboard components
+- Real-time updates
+- Responsive design
+
+### Phase 5: Integration & Polish (Day 8)
+- Connect frontend ↔ backend
+- Real-time WebSocket updates
+- Error handling & loading states
+
+### Phase 6: Demo Prep (Day 9)
+- Sample transaction generator
+- Live demo flow
+- Presentation slides
+- Backup plan
+
+## Why Judges Will Like It
+
+1. **High Impact**: Cybersecurity + AI is a strong hackathon theme
+2. **Technical Complexity**: Real-time ML inference, pattern detection, explainable AI
+3. **Demo Potential**: Live fraud detection is visually impressive
+4. **Business Relevance**: Fintech is a major industry with clear ROI
+5. **Measurable Results**: Can show accuracy metrics, false positive rates
+6. **Real-world Application**: Solves actual problems users face daily
+
+## Success Metrics
+
+- Model accuracy > 95%
+- Real-time prediction latency < 100ms
+- User-friendly dashboard
+- Clear explainable predictions
+- Successful live demo

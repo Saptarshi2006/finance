@@ -1,0 +1,37 @@
+{
+  "target_column": "Is_Fraud",
+  "numerical_features": [
+    "Transaction_Amount",
+    "Account_Age",
+    "Credit_Score",
+    "Previous_Fraud",
+    "Amount_Log",
+    "Hour_Of_Day",
+    "Day_Of_Week",
+    "Is_Night_Transaction",
+    "Amount_To_Credit_Ratio",
+    "Amount_To_Account_Age_Ratio",
+    "Night_And_Past_Fraud_Interaction"
+  ],
+  "categorical_features": [
+    "Transaction_Type",
+    "Device_Used",
+    "Country"
+  ],
+  "expected_input_format": {
+    "Transaction_Amount": "float/int",
+    "Account_Age": "float/int",
+    "Credit_Score": "float/int",
+    "Previous_Fraud": "float/int",
+    "Amount_Log": "float/int",
+    "Hour_Of_Day": "float/int",
+    "Day_Of_Week": "float/int",
+    "Is_Night_Transaction": "float/int",
+    "Amount_To_Credit_Ratio": "float/int",
+    "Amount_To_Account_Age_Ratio": "float/int",
+    "Night_And_Past_Fraud_Interaction": "float/int",
+    "Transaction_Type": "string (e.g., 'Online', 'ATM')",
+    "Device_Used": "string (e.g., 'Online', 'ATM')",
+    "Country": "string (e.g., 'Online', 'ATM')"
+  }
+}
